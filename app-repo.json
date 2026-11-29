@@ -65,11 +65,20 @@
       "developerName": "Zay",
       "subtitle": "Portrait 3v3 history brawler",
       "localizedDescription": "Historical figures brawl in a portrait 3v3 fighting game. This unsigned test build is for Feather on iOS 15.0 or later.",
-      "tintColor": "181838",
+      "tintColor": "C82848",
       "iconURL": "https://raw.githubusercontent.com/Zayk47u/Oblivyx/main/assets/icons/epic-battles-of-history-v004.png",
       "beta": true,
       "appPermissions": {},
       "versions": [
+        {
+          "version": "0.0.25",
+          "buildVersion": "25",
+          "date": "2026-11-29T05:33:25.223263Z",
+          "size": 108801931,
+          "minOSVersion": "15.0",
+          "localizedDescription": "New\n- Hayes uses his authored rig and custom combat animations.\n- Effects v5 adds new contact sparks, Special effects, dodge trails and tag flashes.\nChanged\n- Throws use more committed body motion and improved portrait framing.\n- Mirrormere remains the default arena, with the arena picker available.\n- Cleared contact sounds replace private-test-only audio.\nFixed\n- Battle and Training recordings use a resumable, credential-free upload route.\n- Results display whole-number match statistics.\nKnown issues: Physical-device recording and animation feel still need phone verification. A separate Training lineup fix is not included.",
+          "downloadURL": "https://github.com/Zayk47u/Oblivyx/releases/download/epic-battles-of-history-v0.0.25-b25/EBH-v025-35214049-feather-unsigned.ipa"
+        },
         {
           "version": "0.0.16",
           "buildVersion": "16",
@@ -152,10 +161,10 @@
           "downloadURL": "https://github.com/Zayk47u/Oblivyx/releases/download/epic-battles-of-history-v0.0.23-b23/EBH-de8b252-unsigned.ipa"
         }
       ],
-      "version": "0.0.16",
-      "versionDate": "2026-11-27T11:30:00Z",
-      "size": 86195493,
-      "downloadURL": "https://github.com/Zayk47u/Oblivyx/releases/download/epic-battles-of-history-v0.0.16-b16/EBH-be1ebf6-unsigned.ipa"
+      "version": "0.0.25",
+      "versionDate": "2026-11-29T05:33:25.223263Z",
+      "size": 108801931,
+      "downloadURL": "https://github.com/Zayk47u/Oblivyx/releases/download/epic-battles-of-history-v0.0.25-b25/EBH-v025-35214049-feather-unsigned.ipa"
     },
     {
       "name": "Sample Size",
