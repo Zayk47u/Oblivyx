@@ -18,7 +18,7 @@
       "minOSVersion": "15.0",
       "sha256": "ff14495a300c579ba3801bc960246b3bdff32474095d301534ddb078a5b8643a",
       "fileName": "EBH-v026-5c43671-unsigned.ipa",
-      "sourceURL": "https://nomac.app/api/v1/mac/links/fk7kDIok2df29X90u3Z0m0bcjSCjc3o5/file",
+      "sourceURL": "https://github.com/Zayk47u/Oblivyx/releases/download/epic-battles-of-history-v0.0.26-b26/EBH-v026-5c43671-unsigned.ipa",
       "localizedDescription": "Build v026. The phone shows it as version 0.0.26 (26). It installs over v025.\n\nNew\n- Match impact: heavier hit feel, with hitstop, camera kick and knockback.\n- Three-hit strings and a smoother match flow (intros, tags and KOs).\n- Throws v2 with their own throw camera.\n- Camp Mirrormere v2 and 4 AM Parking Lot B v2, picked from the Arena button.\n- Balance pass and the v004 sound set.\n\nFixed\n- Hayes no longer crashes in Parking Lot B.\n- The game no longer runs out of sound slots at start.\n\nKnown issues: Goody uses a placeholder model, Luther's hammer is a placeholder, and only Hayes's model is final. Not yet tested on a physical iPhone.",
       "sourceCommit": "5c43671e636df0bddb2d54db1b238dfefad46122"
     },
