@@ -18,7 +18,7 @@
       "minOSVersion": "15.0",
       "sha256": "c8a699b640c8c2c9b758545798a76059d41e1bba520d5017c27ad0cba187db48",
       "fileName": "EBH-v027-6a4793c-unsigned.ipa",
-      "sourceURL": "https://nomac.app/api/v1/mac/links/4MApIjMBsdFzNOXjUbKoU2HcFq1r4k-W/file",
+      "sourceURL": "https://github.com/Zayk47u/Oblivyx/releases/download/epic-battles-of-history-v0.0.27-b27/EBH-v027-6a4793c-unsigned.ipa",
       "localizedDescription": "Build v027. The phone shows it as version 0.0.27 (27). It installs over v026.\n\nNew\n- Legends-style camera angle in matches.\n- Camp Mirrormere without the old placeholder props, ready for the new prop set.\n- Houdini's rig and 27 moves are in the build but switched off for now.\n\nKnown issues: Goody uses a placeholder model, Luther's hammer is a placeholder, and only Hayes's model is final. Not yet tested on a physical iPhone.",
       "sourceCommit": "6a4793ca4174b09392faaf71e8f6a8245dd3d0e5"
     },
