@@ -71,6 +71,15 @@
       "appPermissions": {},
       "versions": [
         {
+          "version": "0.0.28",
+          "buildVersion": "28",
+          "date": "2026-12-15T05:22:00Z",
+          "size": 128197240,
+          "minOSVersion": "15.0",
+          "localizedDescription": "Build v028. The phone shows it as version 0.0.28 (28). It installs over v027.\n\nNew\n- Mirrormere night arena.\n- Mirrormere arena music track; the old game music is removed.\n\nChanged\n- Houdini's chain whip hit updated.\n\nFixed\n- Houdini's card hits land correctly.\n- Team select and Versus screens no longer show black.\n\nKnown issues: Goody uses a placeholder model, Luther's hammer is a placeholder, and only Hayes's model is final. Not yet tested on a physical iPhone.",
+          "downloadURL": "https://github.com/Zayk47u/Oblivyx/releases/download/epic-battles-of-history-v0.0.28-b28/EBH-v028-7b8f3d1-unsigned.ipa"
+        },
+        {
           "version": "0.0.27",
           "buildVersion": "27",
           "date": "2026-12-11T23:55:00Z",
@@ -179,10 +188,10 @@
           "downloadURL": "https://github.com/Zayk47u/Oblivyx/releases/download/epic-battles-of-history-v0.0.23-b23/EBH-de8b252-unsigned.ipa"
         }
       ],
-      "version": "0.0.27",
-      "versionDate": "2026-12-11T23:55:00Z",
-      "size": 112622384,
-      "downloadURL": "https://github.com/Zayk47u/Oblivyx/releases/download/epic-battles-of-history-v0.0.27-b27/EBH-v027-6a4793c-unsigned.ipa"
+      "version": "0.0.28",
+      "versionDate": "2026-12-15T05:22:00Z",
+      "size": 128197240,
+      "downloadURL": "https://github.com/Zayk47u/Oblivyx/releases/download/epic-battles-of-history-v0.0.28-b28/EBH-v028-7b8f3d1-unsigned.ipa"
     },
     {
       "name": "Sample Size",
