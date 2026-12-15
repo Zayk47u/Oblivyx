@@ -11,6 +11,18 @@
   "appPermissions": {},
   "versions": [
     {
+      "version": "0.0.29",
+      "buildVersion": "29",
+      "date": "2026-12-15T05:58:00Z",
+      "size": 128290120,
+      "minOSVersion": "15.0",
+      "sha256": "f0265e3c737e986ab83aeceb44a08bc85b521a5d41b3951d73a795548efc6d90",
+      "fileName": "EBH-v029-1c7e817-unsigned.ipa",
+      "sourceURL": "https://nomac.app/api/v1/mac/links/3HiQlOwvF4sgWjv7SGJ8Ysj1EqyLpFkn/file",
+      "localizedDescription": "Build v029. The phone shows it as version 0.0.29 (29). It installs over v028.\n\nFixed\n- The game no longer sticks on the Loading screen (two Mirrormere night arena meshes were too big for iPhone).\n- All approved phone settings are back on (camera, kits, hit feel, arena picker, test mode), which v028 left out.\n\nKnown issues: Goody uses a placeholder model, Luther's hammer is a placeholder, and only Hayes's model is final. Tested on the iPhone simulator, not yet on a physical iPhone.",
+      "sourceCommit": "1c7e817ea57022386952be250a4e3a079adcb063"
+    },
+    {
       "version": "0.0.28",
       "buildVersion": "28",
       "date": "2026-12-15T05:22:00Z",
