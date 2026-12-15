@@ -71,6 +71,15 @@
       "appPermissions": {},
       "versions": [
         {
+          "version": "0.0.29",
+          "buildVersion": "29",
+          "date": "2026-12-15T05:58:00Z",
+          "size": 128290120,
+          "minOSVersion": "15.0",
+          "localizedDescription": "Build v029. The phone shows it as version 0.0.29 (29). It installs over v028.\n\nFixed\n- The game no longer sticks on the Loading screen (two Mirrormere night arena meshes were too big for iPhone).\n- All approved phone settings are back on (camera, kits, hit feel, arena picker, test mode), which v028 left out.\n\nKnown issues: Goody uses a placeholder model, Luther's hammer is a placeholder, and only Hayes's model is final. Tested on the iPhone simulator, not yet on a physical iPhone.",
+          "downloadURL": "https://github.com/Zayk47u/Oblivyx/releases/download/epic-battles-of-history-v0.0.29-b29/EBH-v029-1c7e817-unsigned.ipa"
+        },
+        {
           "version": "0.0.28",
           "buildVersion": "28",
           "date": "2026-12-15T05:22:00Z",
@@ -188,10 +197,10 @@
           "downloadURL": "https://github.com/Zayk47u/Oblivyx/releases/download/epic-battles-of-history-v0.0.23-b23/EBH-de8b252-unsigned.ipa"
         }
       ],
-      "version": "0.0.28",
-      "versionDate": "2026-12-15T05:22:00Z",
-      "size": 128197240,
-      "downloadURL": "https://github.com/Zayk47u/Oblivyx/releases/download/epic-battles-of-history-v0.0.28-b28/EBH-v028-7b8f3d1-unsigned.ipa"
+      "version": "0.0.29",
+      "versionDate": "2026-12-15T05:58:00Z",
+      "size": 128290120,
+      "downloadURL": "https://github.com/Zayk47u/Oblivyx/releases/download/epic-battles-of-history-v0.0.29-b29/EBH-v029-1c7e817-unsigned.ipa"
     },
     {
       "name": "Sample Size",
