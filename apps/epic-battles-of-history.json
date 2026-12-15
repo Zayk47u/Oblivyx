@@ -11,6 +11,18 @@
   "appPermissions": {},
   "versions": [
     {
+      "version": "0.0.28",
+      "buildVersion": "28",
+      "date": "2026-12-15T05:22:00Z",
+      "size": 128197240,
+      "minOSVersion": "15.0",
+      "sha256": "a5b2c465c659a3720bacaf527d87cb84f1c9c970b1d7ea3a18e467ba55fde652",
+      "fileName": "EBH-v028-7b8f3d1-unsigned.ipa",
+      "sourceURL": "https://nomac.app/api/v1/mac/links/Yi1mBBIs5pxx5ZY7KIQDY9WkB5gjqMPy/file",
+      "localizedDescription": "Build v028. The phone shows it as version 0.0.28 (28). It installs over v027.\n\nNew\n- Mirrormere night arena.\n- Mirrormere arena music track; the old game music is removed.\n\nChanged\n- Houdini's chain whip hit updated.\n\nFixed\n- Houdini's card hits land correctly.\n- Team select and Versus screens no longer show black.\n\nKnown issues: Goody uses a placeholder model, Luther's hammer is a placeholder, and only Hayes's model is final. Not yet tested on a physical iPhone.",
+      "sourceCommit": "7b8f3d160584e25fb7346ebbdcbf0188aebe7edd"
+    },
+    {
       "version": "0.0.27",
       "buildVersion": "27",
       "date": "2026-12-11T23:55:00Z",
