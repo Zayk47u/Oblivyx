@@ -71,6 +71,15 @@
       "appPermissions": {},
       "versions": [
         {
+          "version": "0.0.30",
+          "buildVersion": "30",
+          "date": "2026-12-16T10:10:00Z",
+          "size": 156979058,
+          "minOSVersion": "15.0",
+          "localizedDescription": "Build v030. The phone shows it as version 0.0.30 (30). It installs over v029.\n\nNew\n- Stamina retune: shorter pauses between exchanges, and side dodges now cost stamina (the HUD says when a dodge needs more).\n- Team select: tap a picked slot to replace or swap it, with a preview of that slot.\n- Training: pick your team and the dummy team, three each.\n- Two more arenas in the picker: Parking Lot B at night and Moon A.\n- HUD: brighter player health bar, stamina bar with quarter marks, Special plates recentred.\n\nFixed\n- Hayes stands still behind the title menu.\n\nKnown issues: Moon A and Parking Lot B are first versions and below the Mirrormere standard; the Earth on Moon A sits behind the top HUD. Goody uses a placeholder model, Luther's hammer is a placeholder, and only Hayes's model is final. Not yet tested on a physical iPhone.",
+          "downloadURL": "https://github.com/Zayk47u/Oblivyx/releases/download/epic-battles-of-history-v0.0.30-b30/EBH-v030-da88ac9-unsigned.ipa"
+        },
+        {
           "version": "0.0.29",
           "buildVersion": "29",
           "date": "2026-12-15T05:58:00Z",
@@ -197,10 +206,10 @@
           "downloadURL": "https://github.com/Zayk47u/Oblivyx/releases/download/epic-battles-of-history-v0.0.23-b23/EBH-de8b252-unsigned.ipa"
         }
       ],
-      "version": "0.0.29",
-      "versionDate": "2026-12-15T05:58:00Z",
-      "size": 128290120,
-      "downloadURL": "https://github.com/Zayk47u/Oblivyx/releases/download/epic-battles-of-history-v0.0.29-b29/EBH-v029-1c7e817-unsigned.ipa"
+      "version": "0.0.30",
+      "versionDate": "2026-12-16T10:10:00Z",
+      "size": 156979058,
+      "downloadURL": "https://github.com/Zayk47u/Oblivyx/releases/download/epic-battles-of-history-v0.0.30-b30/EBH-v030-da88ac9-unsigned.ipa"
     },
     {
       "name": "Sample Size",
