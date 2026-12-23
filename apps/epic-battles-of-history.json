@@ -18,7 +18,7 @@
       "minOSVersion": "15.0",
       "sha256": "cfd0e0244e9b27e74e3b883f4810fefeddc72d23358ca1c9e9e518580499793d",
       "fileName": "EBH-v031-b1c402a-unsigned.ipa",
-      "sourceURL": "https://nomac.app/api/v1/mac/links/LBdBXFDDSkKVFKwHF72YCu1YctsVzrjH/file",
+      "sourceURL": "https://github.com/Zayk47u/Oblivyx/releases/download/epic-battles-of-history-v0.0.31-b31/EBH-v031-b1c402a-unsigned.ipa",
       "localizedDescription": "Build v031. The phone shows it as version 0.0.31 (31). It installs over v030.\n\nNew\n- Approved fighter moves, a new Hayes idle and walk, Houdini's new idle and arm tattoo.\n- New hit sparks and Special effects.\n- Settings and results screens in the new style.\n\nChanged\n- Hits press into the body and moves flow into each other.\n- Pilate's heavy winds up longer and Washington's light hit is a little weaker.\n\nFixed\n- A hit fighter now flinches for the whole stun.\n- The winner no longer freezes after the last K.O.\n- Openings have no floating wrist patch or cloth.\n- Knocked-out fighters stay down.\n- A refused Heavy no longer eats your next tap.\n\nNot yet tested on a physical iPhone.",
       "sourceCommit": "b1c402afef3941e1d5ce10c7e653bdb4d7c9b27a"
     },
