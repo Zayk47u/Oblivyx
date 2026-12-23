@@ -71,6 +71,15 @@
       "appPermissions": {},
       "versions": [
         {
+          "version": "0.0.31",
+          "buildVersion": "31",
+          "date": "2026-12-23T07:10:00Z",
+          "size": 215791886,
+          "minOSVersion": "15.0",
+          "localizedDescription": "Build v031. The phone shows it as version 0.0.31 (31). It installs over v030.\n\nNew\n- Approved fighter moves, a new Hayes idle and walk, Houdini's new idle and arm tattoo.\n- New hit sparks and Special effects.\n- Settings and results screens in the new style.\n\nChanged\n- Hits press into the body and moves flow into each other.\n- Pilate's heavy winds up longer and Washington's light hit is a little weaker.\n\nFixed\n- A hit fighter now flinches for the whole stun.\n- The winner no longer freezes after the last K.O.\n- Openings have no floating wrist patch or cloth.\n- Knocked-out fighters stay down.\n- A refused Heavy no longer eats your next tap.\n\nNot yet tested on a physical iPhone.",
+          "downloadURL": "https://github.com/Zayk47u/Oblivyx/releases/download/epic-battles-of-history-v0.0.31-b31/EBH-v031-b1c402a-unsigned.ipa"
+        },
+        {
           "version": "0.0.30",
           "buildVersion": "30",
           "date": "2026-12-16T10:10:00Z",
@@ -206,10 +215,10 @@
           "downloadURL": "https://github.com/Zayk47u/Oblivyx/releases/download/epic-battles-of-history-v0.0.23-b23/EBH-de8b252-unsigned.ipa"
         }
       ],
-      "version": "0.0.30",
-      "versionDate": "2026-12-16T10:10:00Z",
-      "size": 156979058,
-      "downloadURL": "https://github.com/Zayk47u/Oblivyx/releases/download/epic-battles-of-history-v0.0.30-b30/EBH-v030-da88ac9-unsigned.ipa"
+      "version": "0.0.31",
+      "versionDate": "2026-12-23T07:10:00Z",
+      "size": 215791886,
+      "downloadURL": "https://github.com/Zayk47u/Oblivyx/releases/download/epic-battles-of-history-v0.0.31-b31/EBH-v031-b1c402a-unsigned.ipa"
     },
     {
       "name": "Sample Size",
