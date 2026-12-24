@@ -71,6 +71,15 @@
       "appPermissions": {},
       "versions": [
         {
+          "version": "0.0.32",
+          "buildVersion": "32",
+          "date": "2026-12-24T05:10:00Z",
+          "size": 216579008,
+          "minOSVersion": "15.0",
+          "localizedDescription": "Build v032. The phone shows it as version 0.0.32 (32). It installs over v031.\n\nNew\n- Knocked-down fighters get up properly, with new falls and get-ups for Hayes and Pilate.\n- A black ink line around the fighters, shorter hit sparks, and the team edge light is gone.\n- The Special meter fills more slowly and stamina comes back twice as fast.\n- Counter Thesis and Skip Ahead slide quickly instead of jumping.\n\nFixed\n- A knockout is one fall.\n- Hit counts end when the combo drops, and CARD NICK ends with its combo.\n- Leaving the app during the final K.O. no longer locks the game.\n- Match videos wait for Wi-Fi to upload.\n\nNot yet tested on a physical iPhone.",
+          "downloadURL": "https://github.com/Zayk47u/Oblivyx/releases/download/epic-battles-of-history-v0.0.32-b32/EBH-v032-9fd8d0e-unsigned.ipa"
+        },
+        {
           "version": "0.0.31",
           "buildVersion": "31",
           "date": "2026-12-23T07:10:00Z",
@@ -215,10 +224,10 @@
           "downloadURL": "https://github.com/Zayk47u/Oblivyx/releases/download/epic-battles-of-history-v0.0.23-b23/EBH-de8b252-unsigned.ipa"
         }
       ],
-      "version": "0.0.31",
-      "versionDate": "2026-12-23T07:10:00Z",
-      "size": 215791886,
-      "downloadURL": "https://github.com/Zayk47u/Oblivyx/releases/download/epic-battles-of-history-v0.0.31-b31/EBH-v031-b1c402a-unsigned.ipa"
+      "version": "0.0.32",
+      "versionDate": "2026-12-24T05:10:00Z",
+      "size": 216579008,
+      "downloadURL": "https://github.com/Zayk47u/Oblivyx/releases/download/epic-battles-of-history-v0.0.32-b32/EBH-v032-9fd8d0e-unsigned.ipa"
     },
     {
       "name": "Sample Size",
