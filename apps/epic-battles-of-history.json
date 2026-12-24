@@ -18,7 +18,7 @@
       "minOSVersion": "15.0",
       "sha256": "eb18ce579eb5b2de6505e0c37ee8a4d8aa4f60924bb86e404105036e44c1a42c",
       "fileName": "EBH-v032-9fd8d0e-unsigned.ipa",
-      "sourceURL": "https://nomac.app/api/v1/mac/links/69fAUIFFJVFmBs4R4iEoJDRSyANxkIxJ/file",
+      "sourceURL": "https://github.com/Zayk47u/Oblivyx/releases/download/epic-battles-of-history-v0.0.32-b32/EBH-v032-9fd8d0e-unsigned.ipa",
       "localizedDescription": "Build v032. The phone shows it as version 0.0.32 (32). It installs over v031.\n\nNew\n- Knocked-down fighters get up properly, with new falls and get-ups for Hayes and Pilate.\n- A black ink line around the fighters, shorter hit sparks, and the team edge light is gone.\n- The Special meter fills more slowly and stamina comes back twice as fast.\n- Counter Thesis and Skip Ahead slide quickly instead of jumping.\n\nFixed\n- A knockout is one fall.\n- Hit counts end when the combo drops, and CARD NICK ends with its combo.\n- Leaving the app during the final K.O. no longer locks the game.\n- Match videos wait for Wi-Fi to upload.\n\nNot yet tested on a physical iPhone.",
       "sourceCommit": "9fd8d0ef9a9831672692672341de46bece378421"
     },
