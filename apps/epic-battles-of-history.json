@@ -11,6 +11,18 @@
   "appPermissions": {},
   "versions": [
     {
+      "version": "0.0.33",
+      "buildVersion": "33",
+      "date": "2026-12-26T07:39:00Z",
+      "size": 298110018,
+      "minOSVersion": "15.0",
+      "sha256": "54b73897d712cf8a87cd0608b33145417cc5e9ed1446266e61ad7d23d0464cb8",
+      "fileName": "EBH-v033-2ce4537-unsigned.ipa",
+      "sourceURL": "https://nomac.app/api/v1/mac/links/V82JqqtN4w6MlPCM9vhsCBjazIjeow14/file",
+      "localizedDescription": "Build v033. The phone shows it as version 0.0.33 (33). It installs over v032.\n\nNew\n- All six fighters use their own bodies.\n- New menus, from the title page to the results.\n- One opening shows both fighters whole, and the last K.O. is one unbroken shot.\n- Pilate's and Hayes's Specials throw the rival across the street.\n- After Houdini vanishes, the rival turns to face him before he blocks or hits.\n\nChanged\n- Flag clips and voice notes leave the phone once their upload is confirmed.\n\nFixed\n- Leaving the app while the title page loads or a match resets no longer locks the game.\n- One damaged match report no longer holds up the other uploads.\n- Blows reach when both fighters strike at once.\n\nKnown issues: many moves are drafts and still look stiff, a tag still pops, and a rival flips round in one step when Houdini vanishes. The download is 81 MB bigger than v032. Not yet tested on a physical iPhone.",
+      "sourceCommit": "2ce453715b4fe4ec2f3b3583bc919c87c1df0c10"
+    },
+    {
       "version": "0.0.32",
       "buildVersion": "32",
       "date": "2026-12-24T05:10:00Z",
