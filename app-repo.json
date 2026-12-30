@@ -71,6 +71,15 @@
       "appPermissions": {},
       "versions": [
         {
+          "version": "0.0.36",
+          "buildVersion": "36",
+          "date": "2026-12-30T17:56:00Z",
+          "size": 285897240,
+          "minOSVersion": "15.0",
+          "localizedDescription": "A test build, v036. The phone shows it as version 0.0.36 (36). It installs over v035. It is here so you can try one thing: the rough Hayes and Pilate exchange in Training.\n\nNew\n- Training has a test button, Rival hits back, for Hayes against Pilate. Pilate covers up after a first punch, takes the next on his arms and punches back. It turns New fighting on with it. It's off every time you open Training, and never on in a match.\n\nNot approved yet, and on in this build\n- Smoother moves: in every fight one move runs into the next instead of cutting.\n- One camera cut after a Special instead of a swing home.\n- New falls and blocks. These show only with New fighting on in Training.\n\nChanged\n- Training's test buttons go off when you leave by Back without a fight.\n\nTry this first, in Training\n1. Start the game and tap TRAINING.\n2. Put Hayes first on your side and Pilate first on the dummy's side. The two test buttons only show for that pair.\n3. Tap FIGHT BACK, then EASY, NORMAL or HARD.\n4. Tap RIVAL HITS BACK. NEW FIGHTING lights up with it.\n5. Tap START. Then play it again with both off. Which one feels better?\n\nKnown faults\n- The exchange is rough. Feet slide in it, and in most walks and dashes.\n- Pilate may stop after two punches while Hayes is still stunned.\n- A punch thrown while you circle can stop short of Pilate's guard.\n- Hayes's grab still doesn't lift the other man, and Luther falls stiffly. Many other moves are drafts.\n- Goody has no moves of her own yet.\n- Missions, Gifts, Events, Story and Shop say Coming soon.\n- Not yet tested on a physical iPhone.\n- The download is 286 MB (the same as 0.0.35).",
+          "downloadURL": "https://github.com/Zayk47u/Oblivyx/releases/download/epic-battles-of-history-v0.0.36-b36/EBH-v036-8f3eb62-unsigned.ipa"
+        },
+        {
           "version": "0.0.35",
           "buildVersion": "35",
           "date": "2026-12-30T07:10:00Z",
@@ -251,10 +260,10 @@
           "downloadURL": "https://github.com/Zayk47u/Oblivyx/releases/download/epic-battles-of-history-v0.0.23-b23/EBH-de8b252-unsigned.ipa"
         }
       ],
-      "version": "0.0.35",
-      "versionDate": "2026-12-30T07:10:00Z",
-      "size": 285821775,
-      "downloadURL": "https://github.com/Zayk47u/Oblivyx/releases/download/epic-battles-of-history-v0.0.35-b35/EBH-v035-5d9b5c7-unsigned.ipa"
+      "version": "0.0.36",
+      "versionDate": "2026-12-30T17:56:00Z",
+      "size": 285897240,
+      "downloadURL": "https://github.com/Zayk47u/Oblivyx/releases/download/epic-battles-of-history-v0.0.36-b36/EBH-v036-8f3eb62-unsigned.ipa"
     },
     {
       "name": "Sample Size",
