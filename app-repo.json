@@ -71,6 +71,15 @@
       "appPermissions": {},
       "versions": [
         {
+          "version": "0.0.35",
+          "buildVersion": "35",
+          "date": "2026-12-30T07:10:00Z",
+          "size": 285821775,
+          "minOSVersion": "15.0",
+          "localizedDescription": "Build v035. The phone shows it as version 0.0.35 (35). It installs over v034.\n\nNew\n- Training has a test button, Special ends sooner, for all six fighters. Turn it on and both fighters are free half a second sooner after a Special. It's off every time you open Training, and never on in a match.\n\nChanged\n- Luther keeps moving through every blow of Door Service. He used to freeze while they landed.\n- Goody lowers her arm after a shot. She used to stand aiming for about a second.\n- Small menu buttons answer a wider touch, FIGHT! on Battle Prep comes at once, and the smallest words are bigger.\n- Training can now switch to MOON from its own arena list.\n- Home and Results are stricter about a match being sent. They no longer say so if the last piece of video is missing, and they say it when the server doesn't answer.\n\nFixed\n- In Time Out, Hayes faces his rival and his fists land. In 0.0.34 he had his back to him.\n- RATE MATCH on Results shows its three questions again. In 0.0.34 the screen looked frozen.\n- Fourteen blows counted from up to 11 cm away. They now touch.\n- The camera no longer hops sideways after Goody's and Houdini's Specials.\n\nLook at this first, in one whole match\n1. Time Out with Hayes: does he face the man he hits?\n2. Goody: shoot twice with a pause between. Does she settle?\n3. Results: does it say your match was sent?\nThen Training: play a Special with Special ends sooner off, then on. Which do you want in every match?\n\nKnown faults\n- After every Special the picture still snaps back to the fight.\n- Pilate, Goody and Hayes glide when they walk. Their steps are too short for their speed.\n- Hayes's grab still doesn't lift the other man, and Luther falls stiffly. Many other moves are drafts.\n- New fighting in Training is still a test with moves that aren't approved.\n- Goody has no moves of her own yet.\n- Missions, Gifts, Events, Story and Shop say Coming soon.\n- Not yet tested on a physical iPhone.\n- The download is 286 MB (0.0.34 was 285 MB).",
+          "downloadURL": "https://github.com/Zayk47u/Oblivyx/releases/download/epic-battles-of-history-v0.0.35-b35/EBH-v035-5d9b5c7-unsigned.ipa"
+        },
+        {
           "version": "0.0.34",
           "buildVersion": "34",
           "date": "2026-12-27T04:20:00Z",
@@ -242,10 +251,10 @@
           "downloadURL": "https://github.com/Zayk47u/Oblivyx/releases/download/epic-battles-of-history-v0.0.23-b23/EBH-de8b252-unsigned.ipa"
         }
       ],
-      "version": "0.0.34",
-      "versionDate": "2026-12-27T04:20:00Z",
-      "size": 285163335,
-      "downloadURL": "https://github.com/Zayk47u/Oblivyx/releases/download/epic-battles-of-history-v0.0.34-b34/EBH-v034-4090b11-unsigned.ipa"
+      "version": "0.0.35",
+      "versionDate": "2026-12-30T07:10:00Z",
+      "size": 285821775,
+      "downloadURL": "https://github.com/Zayk47u/Oblivyx/releases/download/epic-battles-of-history-v0.0.35-b35/EBH-v035-5d9b5c7-unsigned.ipa"
     },
     {
       "name": "Sample Size",
